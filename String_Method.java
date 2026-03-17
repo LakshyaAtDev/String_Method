@@ -13,7 +13,14 @@ public class String_Method {
         System.out.println(name.length());
         System.out.println("Enter your name to verify : ");
         String tg=sc.next();
-        System.out.println(name.equalsIgnoreCase(tg));
+                if (name.equalsIgnoreCase(tg)) {
+            System.out.println("Name matched ✅");
+        } else {
+            System.out.println("Enter your Name Again ❌");
+            String cc=sc.next();
+
+        }
+
 
 
     }
